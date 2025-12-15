@@ -1,0 +1,8 @@
+name: Tenski Test Fail
+on: [push]
+jobs:
+  fail:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "This workflow will fail on purpose"
+      - run: exit 1
